@@ -1,0 +1,4 @@
+interface:
+  display_name: "Website Market Analysis"
+  short_description: "Simple website and competitor audit reports"
+  default_prompt: "Use $website-market-analysis to review this website and save a clear Markdown report in reports/."
